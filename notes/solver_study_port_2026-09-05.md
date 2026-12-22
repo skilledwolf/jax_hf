@@ -65,7 +65,7 @@ Saturated coupled-band finite differences check the Fermi retraction's tangent
 and true free-energy curvature, and a stale legacy-history regression prevents
 unchanged trials from being mistaken for descent.
 The optional saved bilayer reference still predates the corrected energy
-convention; its pre-existing mismatch is tracked in TASKS.md and its fixture was
+convention; its fixture was
 not rewritten as part of this port.
 
 This ports the validated numerical ingredients from the sibling C++ study.
